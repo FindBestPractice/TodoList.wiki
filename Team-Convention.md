@@ -27,7 +27,7 @@ PR Close #35196
 ```
 
 ## Commit Type
-type(optional scope): 내용의 형태이며, :뒤에만 space가 있음
+`type(optional scope): 내용의 형태`이며, `:`뒤에만 space가 있음
 * `feat` : 새로운 기능 추가 및 기존 기능 변경
 * `fix` : 버그 수정 (기존 기능 변경 없이 bug 수정하는 경우)
 * `BREAKING CHANGE` : API 호환성 바뀌거나 라이브러리 변경하는 경우 사용, type과 colon 사이에 `!` 를 삽입
