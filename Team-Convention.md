@@ -39,9 +39,6 @@ PR Close #35196
     * `test` : 테스트 코드, 리펙토링 테스트 코드 추가
     * `chore` : 빌드 업무 수정, 패키지 매니저 수정
 
-## Git Flow
-![Git FLow](https://user-images.githubusercontent.com/106301980/198237744-4dea3bf7-60ee-42f3-8e74-7c26b77207f3.png)
-
 ## PR Convention
 * feature 브랜치(작업) 단위로 PR을 작성하며 web/android 브랜치로 merge 후 develop 브랜치로 PR을 보낸다.
 * “[기능] 제목”형식으로 PR 제목을 작성한다.
